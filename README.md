@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **NameASIF SAFIQ A** | | **Reg. No.:26005746** | |
+| **Name** |:ASIF SAFIQ A | **Reg. No.:** |26005746 |
 |---|---|---|---|
-| **Date:02/12/2026** | | **Batch / Section:19EE305/26ODJ102** | |
+| **Date:** |02/12/2026 | **Batch / Section:** |19EE305/26ODJ102 |
 
 ---
 
